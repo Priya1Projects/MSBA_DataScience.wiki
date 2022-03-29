@@ -6,7 +6,7 @@ I will be adding various analysis I have carried out in my journey of becoming a
 
 1. Netflix has a lot of content and has lot of potential. Can the words in summary of a movie be improved to make a user watch the movie ?
 
-Summar_Text_Analysis.py code takes the top 30% of the most popular genre with least popular genre and compares the relevance between the genre and the words used
-### nltk package usage
-### Family is one of the least popular genres viewed and Action is the most popular. This includes all the movies release in 2020 and 2021
+Summar_Text_Analysis.py code takes the top 30% of the most popular genre with least popular genre and compares the relevance between the genre and the words used. I tried nltk package.
+
+### Family is one of the least popular genres viewed and Action is the most popular. This includes all the movies release in 2020 and 2021. While comparing the least and most popular movies' summaries, I found that there is room for improvement in the summary literature used by Netflix. Here NLP technique is explored.
 
