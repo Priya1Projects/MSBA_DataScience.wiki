@@ -3,3 +3,10 @@ To learn various machine learning techniques and use them to understand data pat
 
 # Content
 I will be adding various analysis I have carried out in my journey of becoming a data scientist. It would be predictive analysis, data modeling, visualizations on some interesting public datasets. 
+
+1. Netflix has a lot of content and has lot of potential. Can the words in summary of a movie be improved to make a user watch the movie ?
+
+Summar_Text_Analysis.py code takes the top 30% of the most popular genre with least popular genre and compares the relevance between the genre and the words used
+### nltk package usage
+### Family is one of the least popular genres viewed and Action is the most popular. This includes all the movies release in 2020 and 2021
+
